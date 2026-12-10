@@ -17,7 +17,7 @@
 [![CPU vs GPU Studio](https://img.shields.io/badge/🎬_CPU_vs_GPU_Studio-스튜디오_열기-3B82F6?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/cpu-gpu-meme/)
 [![X-Dissect](https://img.shields.io/badge/⚡_X--Dissect-바로_사용-22C55E?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/xdissect/?lang=ko)
 [![Trap Floor](https://img.shields.io/badge/💀_Trap_Floor-지금_플레이-F97316?style=for-the-badge&labelColor=0F172A)](https://trapfloor.minhanh.fun)
-[![Flappy X](https://img.shields.io/badge/🐦_Flappy_X-국가전_참전-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
+[![Floppy X](https://img.shields.io/badge/🐦_Floppy_X-글로벌_국가전-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
 [![X @mianmakes](https://img.shields.io/badge/Follow-@mianmakes-FFFFFF?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A)](https://x.com/mianmakes)
 
 </div>
@@ -62,8 +62,8 @@
         <img src="./assets/trapfloor-demo.gif" alt="Trap Floor" width="100%" />
       </a>
       <h3>💀 <a href="https://trapfloor.minhanh.fun">TRAP FLOOR</a></h3>
-      <p><code>대표 게임 · 50 스테이지 · 5 보스</code></p>
-      <p><b>50개의 수제 트롤 스테이지 &amp; 5명의 보스</b>가 1.5MB(<code>PixiJS v8 + Vite</code>)에서 60fps로 매끄럽게 동작합니다. 배신하는 바닥과 가짜 체크포인트를 뚫고 <b>데일리 컵</b> 리플레이를 공유하세요.</p>
+      <p><code>대표 게임 · 수백 스테이지 · 10 보스</code></p>
+      <p><b>수백 개의 수제 트롤 스테이지 &amp; 10명의 보스</b>가 1.5MB(<code>PixiJS v8 + Vite</code>)에서 60fps로 매끄럽게 동작합니다. 배신하는 바닥과 가짜 체크포인트를 뚫고 <b>데일리 컵</b> 리플레이를 공유하세요.</p>
       <p>
         <a href="https://trapfloor.minhanh.fun"><b>▶ Trap Floor 플레이</b></a> ·
         <a href="https://minhanh.fun/?lang=ko"><b>🕹️ Mian Arcade</b></a>
@@ -71,13 +71,13 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://flappyx.online">
-        <img src="./assets/flappyx-demo.gif" alt="Flappy X" width="100%" />
+        <img src="./assets/flappyx-demo.gif" alt="Floppy X" width="100%" />
       </a>
-      <h3>🐦 <a href="https://flappyx.online">FLAPPY X</a></h3>
-      <p><code>실시간 국가전 · 7,500+ 플레이</code></p>
-      <p><b>원탭 8비트 아케이드</b>와 실시간 <b>일본 🇯🇵 vs 베트남 🇻🇳 국가전</b>. 모바일·PC 브라우저에서 바로 참전해 글로벌 랭킹에 도전하세요.</p>
+      <h3>🐦 <a href="https://flappyx.online">FLOPPY X</a></h3>
+      <p><code>글로벌 국가전 · 7,600+ 플레이</code></p>
+      <p><b>원탭 8비트 아케이드</b>와 전 세계가 함께 겨루는 실시간 <b>글로벌 국가전</b>. 모바일·PC 브라우저에서 바로 참전해 랭킹에 도전하세요.</p>
       <p>
-        <a href="https://flappyx.online"><b>▶ Flappy X 플레이</b></a> ·
+        <a href="https://flappyx.online"><b>▶ Floppy X 플레이</b></a> ·
         <a href="https://minhanh.fun/?lang=ko#arena"><b>🏆 라이브 아레나</b></a>
       </p>
     </td>

@@ -17,7 +17,7 @@
 [![CPU vs GPU Studio](https://img.shields.io/badge/🎬_CPU_vs_GPU_Studio-在线体验-3B82F6?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/cpu-gpu-meme/)
 [![X-Dissect](https://img.shields.io/badge/⚡_X--Dissect-立即使用-22C55E?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/xdissect/?lang=zh)
 [![Trap Floor](https://img.shields.io/badge/💀_Trap_Floor-立即开玩-F97316?style=for-the-badge&labelColor=0F172A)](https://trapfloor.minhanh.fun)
-[![Flappy X](https://img.shields.io/badge/🐦_Flappy_X-国家对战-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
+[![Floppy X](https://img.shields.io/badge/🐦_Floppy_X-全球国家战-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
 [![X @mianmakes](https://img.shields.io/badge/关注-@mianmakes-FFFFFF?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A)](https://x.com/mianmakes)
 
 </div>
@@ -62,8 +62,8 @@
         <img src="./assets/trapfloor-demo.gif" alt="Trap Floor" width="100%" />
       </a>
       <h3>💀 <a href="https://trapfloor.minhanh.fun">TRAP FLOOR</a></h3>
-      <p><code>主打游戏 · 50 关 · 5 大 Boss</code></p>
-      <p><b>50 个手工整蛊关卡 + 5 大暴躁 Boss</b>，仅 ~1.5MB（<code>PixiJS v8 + Vite</code>）丝滑 60fps 运行。躲开背叛地板、会爆炸的假存档点与脑洞陷阱，冲击 <b>每日杯</b> 并分享精彩回放。</p>
+      <p><code>主打游戏 · 数百关卡 · 10 大 Boss</code></p>
+      <p><b>数百个手工整蛊关卡 + 10 大暴躁 Boss</b>，仅 ~1.5MB（<code>PixiJS v8 + Vite</code>）丝滑 60fps 运行。躲开背叛地板、会爆炸的假存档点与脑洞陷阱，冲击 <b>每日杯</b> 并分享精彩回放。</p>
       <p>
         <a href="https://trapfloor.minhanh.fun"><b>▶ 立即玩 Trap Floor</b></a> ·
         <a href="https://minhanh.fun/?lang=zh"><b>🕹️ Mian Arcade</b></a>
@@ -71,13 +71,13 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://flappyx.online">
-        <img src="./assets/flappyx-demo.gif" alt="Flappy X" width="100%" />
+        <img src="./assets/flappyx-demo.gif" alt="Floppy X" width="100%" />
       </a>
-      <h3>🐦 <a href="https://flappyx.online">FLAPPY X</a></h3>
-      <p><code>实时国家战 · 7,500+ 局</code></p>
-      <p><b>单键 8-bit 魔性街机</b>，内置实时 <b>日本 🇯🇵 vs 越南 🇻🇳 国家排行榜大战</b>。手机电脑随时开局，冲榜守卫国旗！</p>
+      <h3>🐦 <a href="https://flappyx.online">FLOPPY X</a></h3>
+      <p><code>全球国家战 · 7,600+ 局</code></p>
+      <p><b>单键 8-bit 魔性街机</b>，内置实时 <b>全球国家排行榜大战</b>。手机电脑随时开局，冲榜守卫你的国旗！</p>
       <p>
-        <a href="https://flappyx.online"><b>▶ 立即玩 Flappy X</b></a> ·
+        <a href="https://flappyx.online"><b>▶ 立即玩 Floppy X</b></a> ·
         <a href="https://minhanh.fun/?lang=zh#arena"><b>🏆 实时竞技场</b></a>
       </p>
     </td>

@@ -17,7 +17,7 @@
 [![CPU vs GPU Studio](https://img.shields.io/badge/🎬_CPU_vs_GPU_Studio-スタジオを開く-3B82F6?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/cpu-gpu-meme/)
 [![X-Dissect](https://img.shields.io/badge/⚡_X--Dissect-ツールを開く-22C55E?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/xdissect/?lang=ja)
 [![Trap Floor](https://img.shields.io/badge/💀_Trap_Floor-今すぐプレイ-F97316?style=for-the-badge&labelColor=0F172A)](https://trapfloor.minhanh.fun)
-[![Flappy X](https://img.shields.io/badge/🐦_Flappy_X-日越対決-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
+[![Floppy X](https://img.shields.io/badge/🐦_Floppy_X-世界対抗戦-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
 [![X @mianmakes](https://img.shields.io/badge/Follow-@mianmakes-FFFFFF?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A)](https://x.com/mianmakes)
 
 </div>
@@ -62,8 +62,8 @@
         <img src="./assets/trapfloor-demo.gif" alt="Trap Floor" width="100%" />
       </a>
       <h3>💀 <a href="https://trapfloor.minhanh.fun">TRAP FLOOR</a></h3>
-      <p><code>看板ゲーム · 全50面 · 5ボス</code></p>
-      <p><b>全50面の鬼畜罠アクション＆5体のボス</b>がわずか 1.5MB（<code>PixiJS v8 + Vite</code>）で 60fps 動作。偽チェックポイントや裏切る床を突破し、<b>デイリー杯</b>でリプレイをシェアしよう。</p>
+      <p><code>看板ゲーム · 数百ステージ · 10ボス</code></p>
+      <p><b>数百面の手作り鬼畜罠ステージ＆10体のボス</b>がわずか 1.5MB（<code>PixiJS v8 + Vite</code>）で 60fps 動作。偽チェックポイントや裏切る床を突破し、<b>デイリー杯</b>でリプレイをシェアしよう。</p>
       <p>
         <a href="https://trapfloor.minhanh.fun"><b>▶ Trap Floor を遊ぶ</b></a> ·
         <a href="https://minhanh.fun/?lang=ja"><b>🕹️ Mian Arcade</b></a>
@@ -71,13 +71,13 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://flappyx.online">
-        <img src="./assets/flappyx-demo.gif" alt="Flappy X" width="100%" />
+        <img src="./assets/flappyx-demo.gif" alt="Floppy X" width="100%" />
       </a>
-      <h3>🐦 <a href="https://flappyx.online">FLAPPY X</a></h3>
-      <p><code>日越国別バトル · 7,500+ プレイ</code></p>
-      <p><b>ワンタップ 8bit カオス</b>とリアルタイム <b>日本 🇯🇵 vs ベトナム 🇻🇳 国別バトル</b>。スマホでもPCでも即参戦して国旗を守れ！</p>
+      <h3>🐦 <a href="https://flappyx.online">FLOPPY X</a></h3>
+      <p><code>グローバル国別バトル · 7,600+ プレイ</code></p>
+      <p><b>ワンタップ 8bit カオス</b>と世界中のプレイヤーが競うリアルタイム <b>グローバル国別バトル</b>。スマホでもPCでも即参戦して自国の旗を守れ！</p>
       <p>
-        <a href="https://flappyx.online"><b>▶ Flappy X を遊ぶ</b></a> ·
+        <a href="https://flappyx.online"><b>▶ Floppy X を遊ぶ</b></a> ·
         <a href="https://minhanh.fun/?lang=ja#arena"><b>🏆 ライブアリーナ</b></a>
       </p>
     </td>

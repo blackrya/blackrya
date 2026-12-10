@@ -17,7 +17,7 @@
 [![CPU vs GPU Studio](https://img.shields.io/badge/🎬_CPU_vs_GPU_Studio-Mở_Studio-3B82F6?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/cpu-gpu-meme/)
 [![X-Dissect](https://img.shields.io/badge/⚡_X--Dissect-Dùng_Ngay-22C55E?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/xdissect/?lang=vi)
 [![Trap Floor](https://img.shields.io/badge/💀_Trap_Floor-Chơi_Ngay-F97316?style=for-the-badge&labelColor=0F172A)](https://trapfloor.minhanh.fun)
-[![Flappy X](https://img.shields.io/badge/🐦_Flappy_X-Đấu_Quốc_Gia-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
+[![Floppy X](https://img.shields.io/badge/🐦_Floppy_X-Đấu_Toàn_Cầu-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
 [![X @mianmakes](https://img.shields.io/badge/Theo_dõi-@mianmakes-FFFFFF?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A)](https://x.com/mianmakes)
 
 </div>
@@ -62,8 +62,8 @@
         <img src="./assets/trapfloor-demo.gif" alt="Trap Floor — 50 màn bẫy pixel troll" width="100%" />
       </a>
       <h3>💀 <a href="https://trapfloor.minhanh.fun">TRAP FLOOR</a></h3>
-      <p><code>GAME NỔI BẬT · 50 MÀN · 5 BOSS</code></p>
-      <p><b>50 màn bẫy siêu lầy &amp; 5 Boss cực gắt</b> chạy mượt 60fps chỉ ~1.5MB (<code>PixiJS v8 + Vite</code>). Né sàn sập, checkpoint giả phát nổ, câu đố gài bẫy, đua <b>Cúp Ngày</b> trực tiếp và lưu clip replay khoe bạn bè.</p>
+      <p><code>GAME NỔI BẬT · HÀNG TRĂM MÀN · 10 BOSS</code></p>
+      <p><b>Hàng trăm màn bẫy siêu lầy &amp; 10 Boss cực gắt</b> chạy mượt 60fps chỉ ~1.5MB (<code>PixiJS v8 + Vite</code>). Né sàn sập, checkpoint giả phát nổ, câu đố gài bẫy, đua <b>Cúp Ngày</b> trực tiếp và lưu clip replay khoe bạn bè.</p>
       <p>
         <a href="https://trapfloor.minhanh.fun"><b>▶ Chơi Trap Floor</b></a> ·
         <a href="https://minhanh.fun/?lang=vi"><b>🕹️ Mian Arcade</b></a>
@@ -71,13 +71,13 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://flappyx.online">
-        <img src="./assets/flappyx-demo.gif" alt="Flappy X — Đấu trường quốc gia 8-bit" width="100%" />
+        <img src="./assets/flappyx-demo.gif" alt="Floppy X — Đấu trường toàn cầu 8-bit" width="100%" />
       </a>
-      <h3>🐦 <a href="https://flappyx.online">FLAPPY X</a></h3>
-      <p><code>ĐẤU QUỐC GIA · 7,500+ LƯỢT CHƠI</code></p>
-      <p><b>Game 1 chạm 8-bit gây nghiện</b> kèm đấu trường trực tiếp <b>Nhật Bản 🇯🇵 vs Việt Nam 🇻🇳</b>. Lách bẫy thuật toán, leo bảng xếp hạng toàn cầu và gánh team ngay trên điện thoại hoặc máy tính.</p>
+      <h3>🐦 <a href="https://flappyx.online">FLOPPY X</a></h3>
+      <p><code>ĐẤU TRƯỜNG TOÀN CẦU · 7,600+ LƯỢT CHƠI</code></p>
+      <p><b>Game 1 chạm 8-bit gây nghiện</b> kèm <b>Đấu Trường Quốc Gia Toàn Cầu</b> trực tiếp. Lách bẫy thuật toán, leo bảng xếp hạng thế giới và bảo vệ màu cờ ngay trên điện thoại hoặc máy tính.</p>
       <p>
-        <a href="https://flappyx.online"><b>▶ Chơi Flappy X</b></a> ·
+        <a href="https://flappyx.online"><b>▶ Chơi Floppy X</b></a> ·
         <a href="https://minhanh.fun/?lang=vi#arena"><b>🏆 Đấu Trường Live</b></a>
       </p>
     </td>

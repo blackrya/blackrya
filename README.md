@@ -17,7 +17,7 @@
 [![CPU vs GPU Studio](https://img.shields.io/badge/🎬_CPU_vs_GPU_Studio-Live_App-3B82F6?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/cpu-gpu-meme/)
 [![X-Dissect](https://img.shields.io/badge/⚡_X--Dissect-Live_Tool-22C55E?style=for-the-badge&labelColor=0F172A)](https://minhanh.fun/xdissect/)
 [![Trap Floor](https://img.shields.io/badge/💀_Trap_Floor-Play_Now-F97316?style=for-the-badge&labelColor=0F172A)](https://trapfloor.minhanh.fun)
-[![Flappy X](https://img.shields.io/badge/🐦_Flappy_X-Country_War-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
+[![Floppy X](https://img.shields.io/badge/🐦_Floppy_X-Global_Arena-06B6D4?style=for-the-badge&labelColor=0F172A)](https://flappyx.online)
 [![X @mianmakes](https://img.shields.io/badge/Follow-@mianmakes-FFFFFF?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A)](https://x.com/mianmakes)
 
 </div>
@@ -62,8 +62,8 @@
         <img src="./assets/trapfloor-demo.gif" alt="Trap Floor — 50-Stage Pixel Troll Platformer" width="100%" />
       </a>
       <h3>💀 <a href="https://trapfloor.minhanh.fun">TRAP FLOOR</a></h3>
-      <p><code>FLAGSHIP GAME · 50 STAGES · 5 BOSSES</code></p>
-      <p><b>50 handcrafted troll stages &amp; 5 angry bosses</b> running buttery 60fps in ~1.5MB (<code>PixiJS v8 + Vite</code>). Outsmart betraying floors, exploding fake checkpoints, pop-quiz traps, compete in the live <b>Daily Cup</b>, and share instant death replays.</p>
+      <p><code>FLAGSHIP GAME · HUNDREDS OF STAGES · 10 BOSSES</code></p>
+      <p><b>Hundreds of handcrafted troll stages &amp; 10 angry bosses</b> running buttery 60fps in ~1.5MB (<code>PixiJS v8 + Vite</code>). Outsmart betraying floors, exploding fake checkpoints, pop-quiz traps, compete in the live <b>Daily Cup</b>, and share instant death replays.</p>
       <p>
         <a href="https://trapfloor.minhanh.fun"><b>▶ Play Trap Floor</b></a> ·
         <a href="https://minhanh.fun"><b>🕹️ Mian Arcade</b></a>
@@ -71,13 +71,13 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://flappyx.online">
-        <img src="./assets/flappyx-demo.gif" alt="Flappy X — One-Tap 8-Bit Country War" width="100%" />
+        <img src="./assets/flappyx-demo.gif" alt="Floppy X — One-Tap 8-Bit Global Country War" width="100%" />
       </a>
-      <h3>🐦 <a href="https://flappyx.online">FLAPPY X</a></h3>
-      <p><code>LIVE COUNTRY WAR · 7,500+ RUNS</code></p>
-      <p><b>One-tap 8-bit chaos</b> with a live real-time <b>Japan 🇯🇵 vs Vietnam 🇻🇳 Country War</b>. Dodge algorithm traps, chase the global leaderboard, and defend your flag straight from mobile or desktop browser.</p>
+      <h3>🐦 <a href="https://flappyx.online">FLOPPY X</a></h3>
+      <p><code>GLOBAL COUNTRY WAR · 7,600+ RUNS</code></p>
+      <p><b>One-tap 8-bit chaos</b> with a live <b>Global Country War</b> leaderboard worldwide. Dodge algorithm traps, chase high-score combos, and defend your country's flag straight from mobile or desktop browser.</p>
       <p>
-        <a href="https://flappyx.online"><b>▶ Play Flappy X</b></a> ·
+        <a href="https://flappyx.online"><b>▶ Play Floppy X</b></a> ·
         <a href="https://minhanh.fun/#arena"><b>🏆 Live Arena</b></a>
       </p>
     </td>
