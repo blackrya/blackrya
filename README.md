@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Mian 👋
 
-<!--
-**blackrya/blackrya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solo dev building tiny cursed browser games, lightweight open-source tools for devs & X creators, and weird AI experiments.
 
-Here are some ideas to get you started:
+- 🕹️ **Mian Arcade:** [minhanh.fun](https://minhanh.fun) — instant-play browser games, zero downloads
+- 🔥 **Trap Floor:** [trapfloor.minhanh.fun](https://trapfloor.minhanh.fun) — 500-stage pixel troll platformer running 60fps in 1.5MB (`PixiJS v8 + Vite + Terser`)
+- 🐦 **X (Build in Public):** [@mianmakes](https://x.com/mianmakes)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### What I'm shipping here
+- Open-source utilities for solo devs, indie game builders, and X creators
+- Zero-bloat browser game tech & 60fps Canvas/PixiJS experiments
+- Practical AI workflows that actually save time
+
+#### Core Stack
+`TypeScript` · `PixiJS v8` · `Vite` · `Cloudflare Pages` · `Go` · `SQLite` · `FFmpeg`
